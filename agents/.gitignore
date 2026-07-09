@@ -1,0 +1,58 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+azure-sdk-job-last.log
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# SDK results
+sdk-runner/red-results/
+red-results/
+
+# Environment files - never commit real secrets
+.env
+.env.local
+.env.development
+.env.production
+.env.*.local
+
+# Azure / deployment outputs
+redlab-azure-output.json
+*.log
+
+# Secrets / certificates / keys
+*.key
+*.pem
+*.pfx
+*.p12
+*.cer
+*.crt
+*.secret
+secrets.*
+credentials.*
+token.*
+tokens.*
+
+# VS Code local settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Azure local config
+.azure/
