@@ -60,3 +60,7 @@ Thumbs.db
 
 # Azure local config
 .azure/
+.env.*
+!.env.example
+secrets/
+credentials/
